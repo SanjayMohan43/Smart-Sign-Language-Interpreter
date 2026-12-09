@@ -34,3 +34,9 @@
 pip install -r requirements.txt
 python app.py
 ```
+Open `http://127.0.0.1:5000` in your browser.
+
+## Deploy to Vercel
+1. Push this repository to GitHub (or deploy directly with Vercel CLI: `vercel --prod`).
+2. Vercel detects `requirements.txt` and `vercel.json`, serves `public/` via CDN, and routes dynamic Flask endpoints (`/`, `/translate`, `/api/*`) to `api/index.py`.
+3. Optionally set `SECRET_KEY` in Vercel Project Environment Variables for production session cookies.
